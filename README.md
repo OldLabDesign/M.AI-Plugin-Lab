@@ -17,7 +17,7 @@ autocontido e versionado separadamente do M.AI Core.
 
 - Nenhum arquivo C++ ou JUCE pertence ao M.AI Core; eles vivem exclusivamente aqui.
 - Este repositório **não declara** que o Plugin Lab já possui plugins funcionais.
-- O primeiro plugin funcional (M.AI Synth 0.1) é um projeto mínimo compilável com JUCE.
+- O primeiro plugin funcional (M.AI Synth 0.1) é um projeto mínimo compilável com JUCE 9.0.6.
 - Não modificar o histórico nem os arquivos do M.AI Core (`E:\M.AI-STUDIO\M.AI-Core`).
 
 ## Estrutura de diretórios
@@ -31,7 +31,7 @@ M.AI-Plugin-Lab/
 │   ├── Presets/       Estado, serialização e presets
 │   └── Processing/    Interface de processamento de áudio e eventos MIDI
 ├── NativePlugins/
-│   ├── MAI-Synth
+│   ├── MAI-Synth      Primeiro plugin de referência (JUCE 9.0.6, compilado)
 │   ├── MAI-Filter
 │   ├── MAI-Distortion
 │   ├── MAI-EQ
@@ -47,6 +47,9 @@ M.AI-Plugin-Lab/
 │   └── PerformanceTests
 ├── Examples/
 │   └── ReferencePlugin
+├── ThirdParty/
+│   └── JUCE/          JUCE 9.0.6 (Git submodule, tag 9.0.6)
+├── Builds/            Arquivos de build gerados (não versionados)
 └── Documentation/
     ├── ARCHITECTURE.md
     ├── ROADMAP.md
@@ -60,8 +63,14 @@ M.AI-Plugin-Lab/
 - C++ Compiler: MSVC (cl.exe 19.51.36260, x64) — Visual Studio 2024 Enterprise (v18)
 - Build system: CMake 4.4.4
 - Windows SDK: 10.0.26100.0
-- **JUCE: não instalado** — necessário para os plugins nativos. Documentado em BUILD_INSTRUCTIONS.md.
+- JUCE 9.0.6 (Git submodule em `ThirdParty/JUCE`, tag 9.0.6,
+  commit `654bdbc7a9db0dae90849b44abe91f339e9f0768`)
 - Git: 2.56.0.windows.4
+
+## Resultado da compilação
+
+- M.AI Synth 0.1 Standalone: compilado com sucesso (`MaiSynth.exe`)
+- M.AI Synth 0.1 VST3: compilado com sucesso (`MaiSynth.vst3`)
 
 ## Licença
 
