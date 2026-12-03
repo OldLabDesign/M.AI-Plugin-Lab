@@ -1,0 +1,55 @@
+# M.AI Plugin Lab — .gitignore
+
+# Build
+build/
+build*/
+*/build/
+CMakeCache.txt
+CMakeFiles/
+CMakeLists.txt.user
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+
+# Visual Studio
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.opendb
+*.opensdf
+*.sdf
+*.suo
+*.dot
+ipch/
+Debug/
+Release/
+x64/
+x86/
+*.exe
+*.dll
+*.lib
+*.exp
+*.ilk
+*.pdb
+*.appxrecipe
+*.appxupload
+
+# JUCE
+Projucer/
+*.jucer
+
+# macOS
+.DS_Store
+*.app
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# Temporários
+*.log
+*.tmp
+*.bak
